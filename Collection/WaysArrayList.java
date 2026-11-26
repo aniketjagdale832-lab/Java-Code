@@ -1,5 +1,7 @@
 package Collection;
 
+import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.List;
 
 public class WaysArrayList {
@@ -14,6 +16,12 @@ public class WaysArrayList {
         // al.add(30);
         // System.out.println(al);
 
+        ArrayList<Student> al = new ArrayList<Student>(Arrays.asList(
+            new Student(1,"Aniket","Pune"),
+            new Student(2,"Rahul","Mumbai")
+        ));
+
+        System.out.println(al);
 
         // 2 using List==========================================
         // List<Integer>  numbers = new ArrayList<Integer>();

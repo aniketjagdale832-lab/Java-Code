@@ -1,11 +1,7 @@
 public class Employee1 extends Employee {
 
-
-
-
     double empSalary;
     String empWork;
-
 
     Employee1( double empSalary, String empWork,int empId,String empName,int empAge){
 

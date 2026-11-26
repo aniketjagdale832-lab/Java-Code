@@ -41,7 +41,11 @@ public class Employee2 extends Employee1{
     public static void main(String[] args) {
         
 
-       new Employee2(2,20000,"software Testing",1,"aniket",20);
+    //    Employee2 e = new Employee2(2,20000,"software Testing",1,"aniket",20);
+    //    System.out.println(e);
+          new Employee2(2,20000,"software Testing",1,"aniket",21);
+
+
 
 
 
